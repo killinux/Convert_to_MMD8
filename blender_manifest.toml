@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "convert_to_mmd8"
+version = "0.1.0"
+name = "Convert to MMD 8"
+tagline = "One-click XPS to MMD conversion using XPS Import and MMD Tools"
+maintainer = "killinux"
+type = "add-on"
+tags = ["Rigging", "Import-Export"]
+
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+website = "https://github.com/killinux/Convert_to_MMD8"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", ".git/", "tests/", "*.zip"]
